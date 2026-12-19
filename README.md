@@ -1,7 +1,7 @@
 # 注意
 本项目将会在上游更新到 v5.2 后正式脱离分支（若`monorepo` 的 AI 泛滥现象仍未改善）。
 
-不管怎样，我不希望自己参与创造的东西被 AI 淹没到沦为平庸，毫无特点。
+不管怎样，我不希望自己参与创造的东西被 AI 淹没到沦为平庸，毫无特点，至少在给专门给人类看的东西上。
 
 <div align="center">
 <img width="512" src="./assets/character_marked.png" alt="character">
